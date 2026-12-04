@@ -23,12 +23,12 @@
 <link rel="stylesheet" href="/lp/sem-raspar/styles.css">
 <style>
 .lp-day { padding-block: var(--section); background: var(--paper); }
-.day-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 900px; }
+.day-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .day-grid figure { margin: 0; position: relative; border-radius: 4px; overflow: hidden; background: var(--carbon); }
 .day-grid img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
 .day-grid figcaption { position: absolute; left: 12px; bottom: 12px; padding: 5px 10px; background: var(--ink); color: #fff; border-radius: 2px; font-family: var(--f-mono); font-size: .6875rem; letter-spacing: .14em; text-transform: uppercase; }
 .day-note { margin-top: 18px; color: var(--text-2); font-size: .9375rem; max-width: 62ch; }
-@media (max-width: 560px) { .day-grid { gap: 8px; } }
+@media (max-width: 760px) { .day-grid { grid-template-columns: 1fr 1fr; gap: 8px; } .day-grid figure:last-child { grid-column: 1 / -1; } }
 .doc-logo-bruno { width: 104px; height: auto; margin-left: auto; }
 </style>
 <script>document.documentElement.classList.add('js')</script>
@@ -103,15 +103,16 @@
 <section class="lp-day">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Paciente do Instituto</p>
+      <p class="eyebrow">Pacientes do Instituto</p>
       <h2 class="section-title">Assim fica o cabelo no dia da cirurgia.</h2>
-      <p class="section-lede">Fotos tiradas no dia, já com a marcação do planejamento. O cabelo continua no comprimento de antes, na frente e na nuca.</p>
+      <p class="section-lede">Antes de começar, já com a marcação do planejamento, e logo depois de terminar. O cabelo continua no comprimento de antes: só a área implantada aparece, e os fios ao redor ajudam a cobrir.</p>
     </div>
     <div class="day-grid">
       <figure class="reveal"><img src="/lp/img/tecnicas/noshave-1.webp" width="900" height="1200" loading="lazy" alt="Paciente de frente no dia do transplante sem raspar, com o cabelo no comprimento normal e a linha frontal marcada"><figcaption>De frente</figcaption></figure>
       <figure class="reveal"><img src="/lp/img/tecnicas/noshave-2.webp" width="900" height="1200" loading="lazy" alt="Nuca do paciente no dia do transplante sem raspar, sem raspagem da área doadora"><figcaption>Nuca</figcaption></figure>
+      <figure class="reveal"><img src="/lp/img/tecnicas/noshave-pos.webp" width="900" height="1200" loading="lazy" alt="Logo após o transplante sem raspar: área implantada na linha frontal e entradas, com o cabelo ao redor no comprimento normal"><figcaption>Logo depois</figcaption></figure>
     </div>
-    <p class="day-note">Os olhos foram desfocados para preservar o paciente, que autorizou o uso das fotos. Resultados variam de pessoa para pessoa.</p>
+    <p class="day-note">Os olhos foram desfocados para preservar os pacientes, que autorizaram o uso das fotos. Resultados variam de pessoa para pessoa.</p>
   </div>
 </section>
 
