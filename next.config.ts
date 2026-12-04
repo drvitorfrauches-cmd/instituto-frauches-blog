@@ -3,7 +3,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // Landing page estática do Instituto (Google Meu Negócio): public/lp/index.html
   async rewrites() {
-    return [{ source: "/lp", destination: "/lp/index.html" }];
+    return [
+      { source: "/lp", destination: "/lp/index.html" },
+      { source: "/lp/sem-raspar", destination: "/lp/sem-raspar/index.html" },
+    ];
   },
   async redirects() {
     return [
