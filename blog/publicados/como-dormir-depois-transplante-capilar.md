@@ -1,0 +1,8 @@
+# 277. Como dormir depois do transplante capilar sem encostar nos enxertos?
+
+- **Slug**: `como-dormir-depois-transplante-capilar`
+- **Título publicado**: Como dormir depois do transplante capilar sem tocar nos enxertos
+- **Data**: 2026-12-06
+- **Pilar**: 3 (Pós-operatório e recuperação, `meta.category`: "Transplante capilar")
+- **Keyword primária**: como dormir depois do transplante capilar (objetivo SEO do item; fora da lista de primárias do DNA, variação de "recuperação transplante capilar"; sugerido adicionar às secundárias, junto com a pergunta GEO "Como dormir depois do transplante capilar?")
+- **Observações**: escolhido por rotação. Contando os PRs abertos #172 (dermatite seborreica, pilar 4, 2026-11-27) e #173 (donor dominance, pilar 1, 2026-12-02), os últimos pilares foram 3 (11-20), 2 (11-23), 5 (11-25), 4 (11-27), 1 (12-02), então o pilar 3 era o mais atrasado. Itens 70-84 já cobertos; 296 e 297 (prioridade muito alta) já cobertos por `minoxidil-apos-transplante-capilar` e `finasterida-dutasterida-apos-transplante`; o 277 é o mais antigo elegível do lote 2. Aprofunda a seção curta "Dormir após o transplante" de `recuperacao-transplante-capilar` e o H2 da primeira noite de `primeiras-24-horas-transplante-capilar` (ambos linkados): posição por área receptora (frente, coroa, têmporas, área doadora), montagem da cama, travesseiro, relação honesta entre cabeça elevada e edema (estudo de 2010 em que a posição ao dormir não preveniu o edema), quando voltar a dormir de lado, insônia e erros comuns. Linka também `shock-loss-transplante-capilar`. Categorizado no `guia-transplante-capilar`, seção "Cirurgia, dor e recuperação", logo após primeiras 24 horas.
