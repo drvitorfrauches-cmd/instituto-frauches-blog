@@ -8,8 +8,8 @@ export const meta: PostMeta = {
   title: "Donor dominance no transplante capilar: por que o fio não cai?",
   description: "Donor dominance no transplante capilar: por que o fio tirado da nuca mantém a resistência à calvície quando muda de lugar, e os limites desse princípio.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-02",
-  readingTime: 11,
+  updatedAt: "2026-12-06",
+  readingTime: 12,
   category: "Técnica FUE",
   author: AUTHOR,
   coverImage: {
