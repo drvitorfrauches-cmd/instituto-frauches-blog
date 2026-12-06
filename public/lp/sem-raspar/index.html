@@ -22,6 +22,20 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Jost:wght@200;300;400;500&family=Spectral:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/lp/sem-raspar/styles.css">
 <style>
+.lp-result { padding-block: var(--section); background: var(--ink); color: #fff; }
+.lp-result .section-lede { color: var(--text-dark-2, #A7ADB3); }
+.res-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 20px; align-items: start; margin-top: 36px; }
+.res-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.res-tabs button { font-family: var(--f-display); font-size: .9375rem; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.18); background: none; color: rgba(255,255,255,.72); cursor: pointer; }
+.res-tabs button[aria-selected="true"] { background: #fff; color: var(--ink); border-color: #fff; }
+.res-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.res-pair figure, .res-video { margin: 0; position: relative; border-radius: 4px; overflow: hidden; background: var(--carbon); }
+.res-pair img, .res-video video { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+.res-video video { aspect-ratio: 9 / 16; }
+.res-tag { position: absolute; left: 10px; top: 10px; padding: 5px 10px; border-radius: 2px; font-family: var(--f-mono); font-size: .6875rem; letter-spacing: .14em; text-transform: uppercase; background: var(--ink); color: #fff; }
+.res-tag.after { background: var(--apricot); color: var(--ink); }
+.res-note { margin-top: 14px; color: rgba(255,255,255,.62); font-size: .9375rem; }
+@media (max-width: 860px) { .res-grid { grid-template-columns: 1fr; } .res-video { max-width: 340px; } }
 .lp-day { padding-block: var(--section); background: var(--paper); }
 .day-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .day-grid figure { margin: 0; position: relative; border-radius: 4px; overflow: hidden; background: var(--carbon); }
@@ -98,6 +112,56 @@
     </figure>
   </div>
 </section>
+
+<!-- RESULTADO SEM RASPAR -->
+<section class="lp-result" id="resultado">
+  <div class="wrap">
+    <div class="section-head section-head-split">
+      <div>
+        <p class="eyebrow eyebrow-dark">Paciente operado sem raspar</p>
+        <h2 class="section-title">Antes e depois de 6 meses.</h2>
+      </div>
+      <p class="section-lede">Linha frontal e entradas, operadas sem raspar. Aos 6 meses o resultado ainda está amadurecendo: os fios seguem ganhando espessura até o 12º mês, ou mais.</p>
+    </div>
+    <div class="res-grid">
+      <div>
+        <div class="res-tabs" role="tablist" aria-label="Vistas do caso" data-res-tabs>
+          <button type="button" role="tab" aria-selected="true" data-res="frente">De frente</button>
+          <button type="button" role="tab" aria-selected="false" data-res="linha">Linha frontal</button>
+          <button type="button" role="tab" aria-selected="false" data-res="entrada-direita">Entrada direita</button>
+          <button type="button" role="tab" aria-selected="false" data-res="entrada-esquerda">Entrada esquerda</button>
+          <button type="button" role="tab" aria-selected="false" data-res="cima">De cima</button>
+        </div>
+        <div class="res-pair">
+          <figure><img data-res-a src="/lp/img/sem-raspar/frente-a.webp" width="900" height="1200" alt="Antes do transplante sem raspar, de frente"><span class="res-tag">Antes</span></figure>
+          <figure><img data-res-b src="/lp/img/sem-raspar/frente-b.webp" width="900" height="1200" alt="6 meses depois do transplante sem raspar, de frente"><span class="res-tag after">6 meses</span></figure>
+        </div>
+        <p class="res-note">Olhos desfocados para preservar o paciente, que autorizou o uso das imagens. Resultados variam de pessoa para pessoa.</p>
+      </div>
+      <figure class="res-video">
+        <video src="/lp/img/sem-raspar/video-linha.mp4" poster="/lp/img/sem-raspar/video-linha-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Vídeo da linha frontal aos 6 meses"></video>
+        <span class="res-tag after">Linha frontal · 6 meses</span>
+      </figure>
+    </div>
+  </div>
+</section>
+<script>
+(() => {
+  const tabs = document.querySelector('[data-res-tabs]'); if (!tabs) return;
+  const a = document.querySelector('[data-res-a]'), b = document.querySelector('[data-res-b]');
+  const views = [...tabs.querySelectorAll('[data-res]')];
+  views.forEach(btn => { const v = btn.dataset.res; [new Image(), new Image()].forEach((i, k) => i.src = `/lp/img/sem-raspar/${v}-${k ? 'b' : 'a'}.webp`); });
+  tabs.addEventListener('click', e => {
+    const btn = e.target.closest('[data-res]'); if (!btn) return;
+    const v = btn.dataset.res, nome = btn.textContent.toLowerCase();
+    a.src = `/lp/img/sem-raspar/${v}-a.webp`; a.alt = `Antes do transplante sem raspar, ${nome}`;
+    b.src = `/lp/img/sem-raspar/${v}-b.webp`; b.alt = `6 meses depois do transplante sem raspar, ${nome}`;
+    views.forEach(x => x.setAttribute('aria-selected', String(x === btn)));
+  });
+  const vid = document.querySelector('.res-video video');
+  if (vid && matchMedia('(prefers-reduced-motion: reduce)').matches) { vid.removeAttribute('autoplay'); vid.controls = true; vid.pause(); }
+})();
+</script>
 
 <!-- NO DIA DA CIRURGIA -->
 <section class="lp-day">
