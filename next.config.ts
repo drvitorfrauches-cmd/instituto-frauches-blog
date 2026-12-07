@@ -5,11 +5,14 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       { source: "/lp", destination: "/lp/index.html" },
-      { source: "/lp/sem-raspar", destination: "/lp/sem-raspar/index.html" },
+      // Landing do transplante sem raspar (Google Ads): public/lp/sem-raspar/index.html
+      { source: "/semraspar", destination: "/lp/sem-raspar/index.html" },
     ];
   },
   async redirects() {
     return [
+      { source: "/lp/sem-raspar", destination: "/semraspar", permanent: true },
+      { source: "/sem-raspar", destination: "/semraspar", permanent: true },
       {
         source: "/en/blog",
         destination: "/en",

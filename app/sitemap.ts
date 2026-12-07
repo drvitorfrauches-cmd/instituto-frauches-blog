@@ -29,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${SITE_URL}/lp/sem-raspar`,
+      url: `${SITE_URL}/semraspar`,
       changeFrequency: "monthly",
       priority: 0.8,
     },
