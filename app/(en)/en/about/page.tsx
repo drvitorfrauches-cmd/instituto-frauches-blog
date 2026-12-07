@@ -128,7 +128,7 @@ export default function AboutPage() {
 
       <H2 id="clinic">Instituto Frauches</H2>
       <P>
-        Instituto Frauches is located at Av. Rio Branco, 507, sala 1, Santa
+        Instituto Frauches is located at Av. Rio Branco, 507, Santa
         Lúcia, Vitória, Espírito Santo, Brazil. The clinic has its own
         surgical center and anesthesiology team, and welcomes patients from
         other regions of Brazil and from abroad, with an online
