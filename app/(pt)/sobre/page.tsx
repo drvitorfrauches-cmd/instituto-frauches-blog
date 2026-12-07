@@ -125,7 +125,7 @@ export default function SobrePage() {
 
       <H2 id="instituto-frauches">Instituto Frauches</H2>
       <P>
-        O Instituto Frauches fica na Av. Rio Branco, 507, sala 1, Santa
+        O Instituto Frauches fica na Av. Rio Branco, 507, Santa
         Lúcia, Vitória, Espírito Santo. A clínica conta com centro cirúrgico
         próprio e equipe de anestesistas, e atende pacientes de outras
         regiões do Brasil e do exterior, com pré-avaliação online disponível.

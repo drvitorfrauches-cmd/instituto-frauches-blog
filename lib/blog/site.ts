@@ -34,10 +34,10 @@ export const PHONE_TEL = "+5527992858541";
 export const CNPJ = "38.381.512/0001-18";
 
 export const ADDRESS = {
-  street: "Av. Rio Branco, 507, sala 1, Santa Lúcia",
+  street: "Av. Rio Branco, 507, Santa Lúcia",
   city: "Vitória",
   region: "ES",
-  postalCode: "29056-253",
+  postalCode: "29056-255",
   country: "BR",
 };
 

@@ -74,7 +74,7 @@ tudo em todo artigo):**
   são feitas exclusivamente pelos médicos. A implantação (colocação do
   folículo nas pré-incisões com o implanter) é feita pela equipe cirúrgica.
   Use esse fato sempre que um artigo falar de quem realiza a cirurgia.
-- Endereço/estrutura: Av. Rio Branco, 507, sala 1, Santa Lúcia, Vitória/ES; centro
+- Endereço/estrutura: Av. Rio Branco, 507, Santa Lúcia, Vitória/ES; centro
   cirúrgico próprio, equipe de anestesistas, atende pacientes de outras regiões do
   Brasil e do exterior (pré-avaliação online, recomendação de 3 dias em Vitória
   para acompanhamento pós-operatório).
