@@ -8,7 +8,7 @@ export const meta: PostMeta = {
   title: "Finasterida e fertilidade masculina: altera o espermograma?",
   description: "Finasterida e fertilidade masculina: o que estudos em humanos mostram sobre o espermograma, quem tem mais risco, se o efeito é reversível e quando investigar.",
   publishedAt: "2026-12-07",
-  updatedAt: "2026-12-07",
+  updatedAt: "2026-12-08",
   readingTime: 9,
   category: "Tratamentos capilares",
   author: AUTHOR,
