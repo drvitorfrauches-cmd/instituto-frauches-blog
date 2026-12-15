@@ -8,8 +8,8 @@ export const meta: PostMeta = {
   title: "Transplante capilar em cabelo cacheado: como funciona a FUE?",
   description: "Transplante capilar em cabelo cacheado: por que o folículo curvo muda a extração FUE, o que os estudos mostram sobre perda de enxertos e por que o cacho ajuda na cobertura.",
   publishedAt: "2026-12-14",
-  updatedAt: "2026-12-14",
-  readingTime: 10,
+  updatedAt: "2026-12-15",
+  readingTime: 11,
   category: "Transplante capilar",
   author: AUTHOR,
   coverImage: {
