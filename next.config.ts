@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
       { source: "/lp", destination: "/lp/index.html" },
       // Landing do transplante sem raspar (Google Ads): public/lp/sem-raspar/index.html
       { source: "/semraspar", destination: "/lp/sem-raspar/index.html" },
+      // Frauches Fellow (curso observacional para médicos): public/fellow/index.html
+      { source: "/fellow", destination: "/fellow/index.html" },
     ];
   },
   async redirects() {
