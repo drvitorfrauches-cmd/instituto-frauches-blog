@@ -8,8 +8,8 @@ export const meta: PostMeta = {
   title: "Quem usa anticoagulante pode fazer transplante capilar?",
   description: "Anticoagulante e transplante capilar: quando a cirurgia é possível, por que o sangramento importa para os enxertos e quem decide sobre o remédio antes de operar.",
   publishedAt: "2026-12-13",
-  updatedAt: "2026-12-13",
-  readingTime: 11,
+  updatedAt: "2026-12-15",
+  readingTime: 12,
   category: "Dúvidas frequentes",
   author: AUTHOR,
   coverImage: {
