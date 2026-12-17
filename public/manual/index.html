@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Guia gratuito: transplante capilar sem armadilha · Instituto Frauches</title>
 <meta name="description" content="Como escolher quem vai operar você e evitar fraudes no transplante capilar, em 5 passos. Guia gratuito dos Drs. Vitor e Bruno Frauches.">
-<link rel="canonical" href="https://institutofrauches.blog/manual"><meta property="og:title" content="Transplante capilar sem armadilha: guia gratuito"><meta property="og:description" content="Como escolher quem vai operar você e evitar fraudes, em 5 passos."><meta property="og:image" content="https://institutofrauches.blog/manual/assets/capa-guia.png"><meta property="og:type" content="website"><meta name="theme-color" content="#0B0B0C">
+<link rel="canonical" href="https://www.institutofrauches.blog/manual"><meta property="og:title" content="Transplante capilar sem armadilha: guia gratuito"><meta property="og:description" content="Como escolher quem vai operar você e evitar fraudes, em 5 passos."><meta property="og:image" content="https://www.institutofrauches.blog/manual/assets/capa-guia.png"><meta property="og:type" content="website"><meta name="theme-color" content="#0B0B0C">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Jost:wght@200;300;400;500&family=Spectral:ital,wght@0,300;0,400;1,300&display=swap">
 <link rel="stylesheet" href="/manual/estilo.css"></head><body>
 <div class="wrap">
@@ -65,7 +65,7 @@ f.onsubmit=async e=>{e.preventDefault();err.style.display='none';
  const dados={nome:n,whatsapp:w,email:em,consentimento:true,origem:location.href,
   utm_source:p.get('utm_source'),utm_medium:p.get('utm_medium'),utm_campaign:p.get('utm_campaign'),utm_content:p.get('utm_content'),utm_term:p.get('utm_term'),fbclid:p.get('fbclid'),quando:new Date().toISOString()};
  if(window.FUNIL.formEndpoint){
-  try{const r=await fetch(window.FUNIL.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(dados)});if(!r.ok)throw 0}
+  try{const r=await fetch(window.FUNIL.formEndpoint,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(dados)});if(!r.ok)throw 0}
   catch(x){return bad('Não foi possível enviar agora. Tente de novo em instantes.')}
  }
  if(window.fbq)fbq('track','Lead');
