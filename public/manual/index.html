@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia gratuito: transplante capilar sem armadilha · Instituto Frauches</title>
+<meta name="description" content="Como escolher quem vai operar você e evitar fraudes no transplante capilar, em 5 passos. Guia gratuito dos Drs. Vitor e Bruno Frauches.">
+<link rel="canonical" href="https://institutofrauches.blog/manual"><meta property="og:title" content="Transplante capilar sem armadilha: guia gratuito"><meta property="og:description" content="Como escolher quem vai operar você e evitar fraudes, em 5 passos."><meta property="og:image" content="https://institutofrauches.blog/manual/assets/capa-guia.png"><meta property="og:type" content="website"><meta name="theme-color" content="#0B0B0C">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Jost:wght@200;300;400;500&family=Spectral:ital,wght@0,300;0,400;1,300&display=swap">
+<link rel="stylesheet" href="/manual/estilo.css"></head><body>
+<div class="wrap">
+ <div class="top"><img src="/manual/assets/logo-vitor-frauches.png" alt="Vitor Frauches"><img src="/manual/assets/logo-bruno-frauches.png" alt="Bruno Frauches"></div>
+ <header class="hero">
+  <div>
+   <div class="eyebrow">Guia gratuito para pacientes</div>
+   <h1>Transplante capilar <b>sem armadilha</b></h1>
+   <p class="sub" style="margin-top:20px">Como escolher quem vai operar você e evitar fraudes, em 5 passos. Feito por dois médicos cirurgiões capilares.</p>
+   <button class="btn" data-open>Quero receber o guia</button>
+   <div class="prov"><span>Gratuito</span><span>PDF de 28 páginas</span><span>Cadastro em 1 minuto</span></div>
+  </div>
+  <img class="capa" src="/manual/assets/capa-guia.png" alt="Capa do guia Transplante capilar sem armadilha">
+ </header>
+</div>
+<section class="sec"><div class="wrap">
+ <div class="eyebrow">O que você vai aprender</div><h2>Cinco conferências que levam menos de uma hora</h2>
+ <div class="grid3">
+  <div class="card"><div class="n">1</div><h3>Confira o médico</h3><p>Como consultar o CRM e a formação de quem vai operar você.</p></div>
+  <div class="card"><div class="n">2</div><h3>Confira quem opera</h3><p>Quem faz cada etapa da cirurgia e que estrutura o lugar precisa ter.</p></div>
+  <div class="card"><div class="n">3</div><h3>Desconfie do anúncio</h3><p>Promessas, preços, fotos de antes e depois e pressão de venda.</p></div>
+  <div class="card"><div class="n">4</div><h3>Leve as perguntas certas</h3><p>Uma lista de 12 perguntas pronta para qualquer consulta.</p></div>
+  <div class="card"><div class="n">5</div><h3>Proteja-se</h3><p>Contrato, golpes digitais e pagamentos, e o que fazer se algo der errado.</p></div>
+  <div class="card"><div class="n">+</div><h3>Checklist de bolso</h3><p>10 sinais para parar e pensar antes de fechar qualquer coisa.</p></div>
+ </div></div></section>
+<section class="sec"><div class="wrap">
+ <div class="eyebrow">Quem escreve</div><h2>Dois médicos, uma única cirurgia</h2>
+ <div class="docs">
+  <div class="doc"><img src="/manual/assets/dr-vitor.jpg" alt="Dr. Vitor Frauches"><h3>Dr. Vitor Frauches</h3><p>Médico especialista em transplante capilar. Professor da pós-graduação da BWS. Membro da ISHRS. CRM-ES 10.229.</p></div>
+  <div class="doc"><img src="/manual/assets/dr-bruno.jpg" alt="Dr. Bruno Frauches"><h3>Dr. Bruno Frauches</h3><p>Médico, cirurgião capilar e sócio do Instituto Frauches. CRM-ES 13.369 · RQE 11.021.</p></div>
+ </div>
+ <p style="margin-top:34px"><button class="btn" data-open>Quero receber o guia</button></p>
+</div></section>
+<footer><div class="wrap legal">Instituto Frauches · Vitória, ES · Material informativo, elaborado conforme a Resolução CFM nº 2.336/2023. Não promete resultado nem substitui a consulta médica; os resultados variam de paciente para paciente. <a href="/politica-de-privacidade" style="color:#A7ADB3">Política de privacidade</a></div></footer>
+
+<div class="ov" id="ov"><form class="form" id="f" novalidate>
+ <button type="button" class="x" data-close aria-label="Fechar">×</button>
+ <div class="eyebrow">O guia: transplante capilar sem armadilha</div>
+ <h3>Para onde enviamos o seu guia?</h3>
+ <label for="n">Nome</label><input id="n" type="text" autocomplete="given-name" required>
+ <label for="w">WhatsApp, com o DDD</label><input id="w" type="tel" placeholder="(27) 99999-9999" autocomplete="tel" required>
+ <label for="e">E-mail</label><input id="e" type="email" autocomplete="email" required>
+ <div class="chk"><input id="c" type="checkbox"><span>Ao enviar, você autoriza o Instituto Frauches a usar estes dados para enviar o guia e falar com você por WhatsApp e por e-mail, como prevê a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Você pode pedir a exclusão quando quiser.</span></div>
+ <button class="btn block" type="submit">Quero receber o guia →</button>
+ <div class="err" id="err"></div>
+</form></div>
+<script src="/manual/config.js"></script>
+<script>
+const ov=document.getElementById('ov'),f=document.getElementById('f'),err=document.getElementById('err');
+document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{ov.classList.add('on');document.getElementById('n').focus()});
+document.querySelector('[data-close]').onclick=()=>ov.classList.remove('on');
+ov.onclick=e=>{if(e.target===ov)ov.classList.remove('on')};
+const p=new URLSearchParams(location.search);
+f.onsubmit=async e=>{e.preventDefault();err.style.display='none';
+ const n=f.n.value.trim(),w=f.w.value.replace(/\D/g,''),em=f.e.value.trim();
+ const bad=m=>{err.textContent=m;err.style.display='block'};
+ if(n.length<2)return bad('Digite o seu nome.');
+ if(w.length<10||w.length>13)return bad('Digite o WhatsApp com o DDD.');
+ if(!/^\S+@\S+\.\S+$/.test(em))return bad('Confira o e-mail.');
+ if(!f.c.checked)return bad('Marque a autorização para receber o guia.');
+ const dados={nome:n,whatsapp:w,email:em,consentimento:true,origem:location.href,
+  utm_source:p.get('utm_source'),utm_medium:p.get('utm_medium'),utm_campaign:p.get('utm_campaign'),utm_content:p.get('utm_content'),utm_term:p.get('utm_term'),fbclid:p.get('fbclid'),quando:new Date().toISOString()};
+ if(window.FUNIL.formEndpoint){
+  try{const r=await fetch(window.FUNIL.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(dados)});if(!r.ok)throw 0}
+  catch(x){return bad('Não foi possível enviar agora. Tente de novo em instantes.')}
+ }
+ if(window.fbq)fbq('track','Lead');
+ location.href=window.FUNIL.paginaObrigado+'?n='+encodeURIComponent(n.split(' ')[0]);
+};
+</script></body></html>

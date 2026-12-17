@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
       { source: "/semraspar", destination: "/lp/sem-raspar/index.html" },
       // Frauches Fellow (curso observacional para médicos): public/fellow/index.html
       { source: "/fellow", destination: "/fellow/index.html" },
+      // Guia gratuito (funil de anúncios): public/manual/
+      { source: "/manual", destination: "/manual/index.html" },
+      { source: "/manual/obrigado", destination: "/manual/obrigado.html" },
     ];
   },
   async redirects() {
