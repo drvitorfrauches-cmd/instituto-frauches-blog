@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O seu guia está pronto · Instituto Frauches</title><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0B0B0C">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Jost:wght@200;300;400;500&family=Spectral:ital,wght@0,300;0,400;1,300&display=swap">
+<link rel="stylesheet" href="/manual/estilo.css"></head><body>
+<div class="ok"><b>Cadastro recebido.</b> <span id="nm"></span></div>
+<div class="wrap">
+ <div class="top"><img src="/manual/assets/logo-vitor-frauches.png" alt="Vitor Frauches"><img src="/manual/assets/logo-bruno-frauches.png" alt="Bruno Frauches"></div>
+ <div style="padding:26px 0 20px;max-width:720px">
+  <div class="eyebrow">Antes de abrir o guia</div>
+  <h1>Escolher bem é o <b>primeiro passo</b> do resultado</h1>
+  <p class="sub" style="margin-top:18px">Baixe o guia e leve a lista de 12 perguntas do capítulo 10 para qualquer consulta, seja com quem for.</p>
+ </div>
+ <div class="dl">
+  <img src="/manual/assets/capa-guia.png" alt="Capa do guia">
+  <div><h2 style="font-size:26px">Guia: transplante capilar sem armadilha</h2><p>PDF · 28 páginas · gratuito</p>
+  <a class="btn" id="dl" href="/manual/assets/Guia-Transplante-Capilar-Sem-Armadilha.pdf" download>Baixar o guia em PDF</a></div>
+ </div>
+ <div class="sec" id="vsec" style="border:0;padding-bottom:30px"><div class="eyebrow">Um recado dos médicos</div><h2>Veja o que conferir antes de decidir</h2>
+  <div class="vid" id="vid">Vídeo dos Drs. Vitor e Bruno em breve</div></div>
+ <div class="sec"><h2>O que acontece agora</h2>
+  <div class="grid3">
+   <div class="card"><div class="n">1</div><h3>Leia com calma</h3><p>O guia não precisa ser lido de uma vez. Comece pelo checklist de bolso.</p></div>
+   <div class="card"><div class="n">2</div><h3>Leve as perguntas</h3><p>Use a lista do capítulo 10 em qualquer consulta, inclusive em outras clínicas.</p></div>
+   <div class="card"><div class="n">3</div><h3>Se quiser conversar</h3><p>Nossa equipe fala com você pelo WhatsApp e marca a consulta com o médico.</p></div>
+  </div>
+  <p style="margin-top:28px"><a class="btn" id="wa" href="#">Falar com a equipe no WhatsApp</a></p>
+ </div>
+</div>
+<footer><div class="wrap legal">Instituto Frauches · Vitória, ES · Material informativo, conforme a Resolução CFM nº 2.336/2023. Não promete resultado nem substitui a consulta médica.</div></footer>
+<script src="/manual/config.js"></script>
+<script>
+const n=new URLSearchParams(location.search).get('n');if(n)document.getElementById('nm').textContent=n+', o seu guia está pronto para baixar.';else document.getElementById('nm').textContent='O seu guia está pronto para baixar.';
+document.getElementById('dl').href=window.FUNIL.guiaPdf;
+document.getElementById('wa').href='https://wa.me/'+window.FUNIL.whatsapp+'?text='+encodeURIComponent('Olá, baixei o guia e gostaria de marcar uma consulta.');
+if(window.FUNIL.videoEmbed)document.getElementById('vid').innerHTML='<iframe src="'+window.FUNIL.videoEmbed+'" style="width:100%;height:100%;border:0" allowfullscreen></iframe>';
+else document.getElementById('vsec').style.display='none';
+</script></body></html>
