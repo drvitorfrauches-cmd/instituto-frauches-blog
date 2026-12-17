@@ -6,3 +6,4 @@ window.FUNIL = {
   videoEmbed: "",              // vídeo do Dr. Vitor (opcional)
   whatsapp: "5527992858541"
 };
+// atualizado em 17/12/2026
