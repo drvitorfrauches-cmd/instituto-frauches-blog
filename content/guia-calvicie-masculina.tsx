@@ -9,7 +9,7 @@ export const meta: PostMeta = {
   description:
     "Por onde começar sobre calvície masculina: primeiros sinais, diagnóstico, tratamento clínico e quando considerar a cirurgia, com links pra cada tema em detalhe.",
   publishedAt: "2026-07-26",
-  updatedAt: "2026-12-06",
+  updatedAt: "2026-12-21",
   readingTime: 3,
   category: "Guias",
   author: AUTHOR,
@@ -43,6 +43,7 @@ export default function Article() {
         <LI><Link href="/blog/calvicie-aos-18-anos" className="underline">{"Calvície pode começar aos 18 anos?"}</Link>{": por que o início pode ser precoce, os primeiros sinais nessa faixa etária e o que fazer diante do diagnóstico."}</LI>
         <LI><Link href="/blog/deficiencia-de-vitamina-d-causa-queda-de-cabelo" className="underline">{"Deficiência de vitamina D causa queda de cabelo?"}</Link>{": o papel da vitamina D no ciclo capilar, quem tem mais risco de deficiência e quando vale investigar com exame."}</LI>
         <LI><Link href="/blog/testosterona-causa-calvicie-masculina" className="underline">{"Testosterona causa calvície masculina?"}</Link>{": o papel da DHT e da genética, o que os estudos mostram sobre níveis hormonais e o que muda para quem faz reposição."}</LI>
+        <LI><Link href="/blog/creatina-causa-queda-de-cabelo" className="underline">{"Creatina causa queda de cabelo?"}</Link>{": de onde veio a suspeita, o que mostrou o ensaio que mediu os fios e o que investigar quando o cabelo cai."}</LI>
         <LI><Link href="/blog/caneta-emagrecedora-queda-de-cabelo" className="underline">{"Caneta emagrecedora causa queda de cabelo?"}</Link>{": por que Ozempic, Mounjaro e Wegovy podem levar a uma queda temporária pelo emagrecimento rápido e quando ela revela uma calvície genética."}</LI>
         <LI><Link href="/blog/calvicie-e-efluvio-telogeno" className="underline">{"Calvície e eflúvio telógeno ao mesmo tempo: é possível?"}</Link>{": como as duas condições se sobrepõem, o que a tricoscopia ajuda a separar e o que muda no tratamento."}</LI>
         <LI><Link href="/blog/dermatite-seborreica-queda-de-cabelo" className="underline">{"Dermatite seborreica causa queda de cabelo?"}</Link>{": quando a inflamação do couro cabeludo derruba fios, como diferenciar da calvície genética e quando a suspeita vai além da dermatite."}</LI>
