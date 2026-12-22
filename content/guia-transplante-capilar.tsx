@@ -9,8 +9,8 @@ export const meta: PostMeta = {
   description:
     "Por onde começar sobre transplante capilar: técnica FUE, área doadora, preço, dor, recuperação, resultado e como escolher uma clínica, tudo em um só lugar.",
   publishedAt: "2026-07-26",
-  updatedAt: "2026-12-15",
-  readingTime: 5,
+  updatedAt: "2026-12-22",
+  readingTime: 6,
   category: "Guias",
   author: AUTHOR,
   coverImage: {
@@ -76,6 +76,7 @@ export default function Article() {
         <LI><Link href="/blog/shock-loss-transplante-capilar" className="underline">{"O que é shock loss"}</Link>{": por que alguns fios caem nas primeiras semanas após a cirurgia, e quando isso é esperado."}</LI>
         <LI><Link href="/blog/primeiras-24-horas-transplante-capilar" className="underline">{"Primeiras 24 horas após o transplante capilar"}</Link>{": o que é normal no primeiro dia, checklist de cuidados e sinais de alerta."}</LI>
         <LI><Link href="/blog/como-dormir-depois-transplante-capilar" className="underline">{"Como dormir depois do transplante capilar"}</Link>{": posição, altura da cabeça, travesseiro, relação com o inchaço e quando voltar a dormir de lado."}</LI>
+        <LI><Link href="/blog/inchaco-transplante-capilar" className="underline">{"Inchaço depois do transplante capilar"}</Link>{": por que a testa e as pálpebras incham, quantos dias dura e quais sinais pedem atendimento."}</LI>
         <LI><Link href="/blog/nadar-apos-transplante-capilar" className="underline">{"Nadar após transplante capilar"}</Link>{": por que piscina, mar e sauna precisam esperar, e como voltar à água com segurança."}</LI>
         <LI><Link href="/blog/voltar-ao-trabalho-apos-transplante-capilar" className="underline">{"Voltar ao trabalho após transplante capilar"}</Link>{": prazos por tipo de trabalho, efeito da raspagem e do inchaço e como planejar a folga."}</LI>
       </UL>
