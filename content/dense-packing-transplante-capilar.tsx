@@ -8,8 +8,8 @@ export const meta: PostMeta = {
   title: "Dense packing no transplante capilar: mais denso é melhor?",
   description: "Dense packing no transplante capilar é implantar enxertos muito próximos numa só cirurgia. Veja o que os estudos mostram, os riscos e quem é candidato.",
   publishedAt: "2026-12-21",
-  updatedAt: "2026-12-21",
-  readingTime: 10,
+  updatedAt: "2026-12-22",
+  readingTime: 12,
   category: "Técnica FUE",
   author: AUTHOR,
   coverImage: {
@@ -30,9 +30,9 @@ export default function Article() {
       <Cta href={WHATSAPP_URL}>{"Quer saber qual densidade o seu couro cabeludo comporta e quantos enxertos a sua nuca pode ceder para isso? As duas medidas são feitas na avaliação."}</Cta>
 
       <H2 id="o-que-e-dense-packing">{"O que é dense packing no transplante capilar?"}</H2>
-      <P>{"Dense packing significa \"empacotamento denso\": colocar mais de 30 a 35 unidades foliculares por centímetro quadrado em uma mesma operação. Essa é a definição usada em uma revisão de 2013 da Facial Plastic Surgery Clinics of North America, escrita por dois cirurgiões que trabalham com a técnica. Unidade folicular é o agrupamento natural em que o cabelo nasce, com um a quatro fios."}</P>
-      <P>{"O objetivo, segundo os autores, é chegar a um aspecto mais uniforme e natural depois de um único procedimento. Eles mesmos fazem a ressalva: embora desejável em princípio, a estratégia não serve para todos, e em alguns tipos de cabelo, como o muito grosso ou o cacheado, pode nem ser possível."}</P>
-      <P>{"O corte de 30 a 35 não é uma fronteira biológica. É uma convenção entre cirurgiões, e outros textos usam números diferentes. Uma diretriz indiana de 2008, por exemplo, recomenda uma densidade mínima de 35 a 45 unidades por centímetro quadrado, valor que já entraria na definição de dense packing da revisão de 2013. Quando alguém disser que faz dense packing, vale perguntar de quantas unidades por centímetro quadrado está falando, e em qual região da cabeça."}</P>
+      <P>{"Dense packing significa \"empacotamento denso\": colocar mais de 50 a 55 unidades foliculares por centímetro quadrado em uma mesma operação. Unidade folicular é o agrupamento natural em que o cabelo nasce, com um a quatro fios."}</P>
+      <P>{"O objetivo é chegar a um aspecto mais uniforme e natural depois de um único procedimento. Embora desejável em princípio, a estratégia não serve para todos, e em alguns tipos de cabelo, como o muito grosso ou o cacheado, pode nem ser possível."}</P>
+      <P>{"O corte de 50 a 55 não é uma fronteira biológica. É uma convenção entre cirurgiões, e outros textos usam números diferentes. Uma diretriz indiana de 2008, por exemplo, recomenda uma densidade mínima de 35 a 45 unidades por centímetro quadrado, valor que já entraria na definição de dense packing da revisão de 2013. Quando alguém disser que faz dense packing, vale perguntar de quantas unidades por centímetro quadrado está falando, e em qual região da cabeça."}</P>
 
       <H2 id="enxertos-proximos-sobrevivem">{"Enxertos muito próximos sobrevivem menos?"}</H2>
       <P>{"Não necessariamente. Os poucos dados disponíveis em humanos mostram que enxertos muito próximos podem crescer bem quando a técnica é adequada, mas a evidência é limitada demais para garantir isso em qualquer paciente."}</P>
