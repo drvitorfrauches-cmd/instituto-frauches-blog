@@ -9,7 +9,7 @@ export const meta: PostMeta = {
   description:
     "Inchaço depois do transplante capilar é comum na testa e nas pálpebras. Veja quando começa, quantos dias dura, o que ajuda e os sinais de alerta.",
   publishedAt: "2026-12-21",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-22",
   readingTime: 12,
   category: "Transplante capilar",
   author: AUTHOR,
@@ -32,7 +32,7 @@ export default function Article() {
 
       <H2 id="por-que-a-testa-incha">{"Por que a testa incha se a cirurgia foi no couro cabeludo?"}</H2>
 
-      <P>{"A testa incha porque o líquido infiltrado no couro cabeludo durante a cirurgia desce com a gravidade. Para operar, a equipe injeta anestésico local e uma solução chamada tumescente, feita de soro com medicamentos, que firma a pele e diminui o sangramento. O corpo absorve esse volume aos poucos. Parte dele escorre por baixo da pele, chega à testa e depois às pálpebras, onde a pele é fina e qualquer acúmulo aparece."}</P>
+      <P>{"A testa incha porque o líquido infiltrado no couro cabeludo durante a cirurgia desce com a gravidade. Para operar, o cirurgião injeta anestésico local e uma solução chamada tumescente, feita de soro com medicamentos, que firma a pele e diminui o sangramento. O corpo absorve esse volume aos poucos. Parte dele escorre por baixo da pele, chega à testa e depois às pálpebras, onde a pele é fina e qualquer acúmulo aparece."}</P>
 
       <P>{"A isso se soma a inflamação normal de cicatrização. Cada pequeno canal aberto para receber um enxerto é uma ferida minúscula, e a região responde retendo um pouco de líquido. O nome médico desse acúmulo é edema."}</P>
 
