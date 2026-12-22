@@ -9,8 +9,8 @@ export const meta: PostMeta = {
   description:
     "Creatina causa queda de cabelo? Veja de onde veio essa ideia, o que mostrou o primeiro ensaio que mediu os fios e o que fazer se o seu cabelo está caindo.",
   publishedAt: "2026-12-21",
-  updatedAt: "2026-12-21",
-  readingTime: 10,
+  updatedAt: "2026-12-22",
+  readingTime: 11,
   category: "Calvície e tricologia",
   author: AUTHOR,
   coverImage: {
