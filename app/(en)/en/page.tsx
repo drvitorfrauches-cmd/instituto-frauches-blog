@@ -67,7 +67,7 @@ const REASONS = [
   },
   {
     title: "Experience and teaching",
-    text: "More than 1,200 surgeries performed. Dr. Vitor is a postgraduate professor of hair transplantation and a member of the ISHRS.",
+    text: "More than 1,500 surgeries performed. Dr. Vitor is a postgraduate professor of hair transplantation and a member of the ISHRS.",
   },
 ];
 

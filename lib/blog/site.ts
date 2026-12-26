@@ -84,7 +84,7 @@ export const AUTHOR_CREDENTIALS_EN = [
   "Physician, CRM-ES 10.229 (Brazil)",
   "Practice in trichology and hair transplantation",
   "Postgraduate professor of trichology and hair transplantation",
-  "More than 1,200 surgeries performed",
+  "More than 1,500 surgeries performed",
   "Member of the ISHRS (International Society of Hair Restoration Surgery)",
 ];
 
@@ -92,7 +92,7 @@ export const AUTHOR_CREDENTIALS = [
   "Médico, CRM-ES 10.229",
   "Atuação em tricologia e transplante capilar",
   "Professor de pós-graduação em tricologia e transplante capilar",
-  "Mais de 1.200 cirurgias realizadas",
+  "Mais de 1.500 cirurgias realizadas",
   "Membro da ISHRS (International Society of Hair Restoration Surgery)",
 ];
 
