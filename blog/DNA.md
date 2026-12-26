@@ -79,11 +79,11 @@ tudo em todo artigo):**
   Brasil e do exterior (pré-avaliação online, recomendação de 3 dias em Vitória
   para acompanhamento pós-operatório).
 - Números institucionais (tratar sempre como **dado divulgado pela clínica**, citar
-  sem transformar em promessa de resultado individual): mais de 1.300 transplantes
-  capilares realizados (site institucional cita "mais de 1.200"; matéria de maio de
-  2026 cita "mais de 1.300" e "mais de 6 milhões de folículos transplantados" — use
-  o número mais recente disponível e, na dúvida, a formulação mais conservadora),
-  taxa de fixação divulgada acima de 95% (cite como estatística institucional,
+  sem transformar em promessa de resultado individual): mais de 1.500 cirurgias
+  realizadas pelo Dr. Vitor (número informado por ele em 2026-12-26, o mesmo da
+  caixa de autor em `lib/blog/site.ts`; use este até ele informar outro e não volte
+  a contagens anteriores), mais de 6 milhões de folículos transplantados (matéria de maio de
+  2026), taxa de fixação divulgada acima de 95% (cite como estatística institucional,
   nunca como garantia individual de resultado).
 - **Política de preço (decisão confirmada em 2026-07-31)**: o blog não publica um
   valor fechado do Instituto Frauches, nem faixa própria da clínica. Quando um
@@ -101,8 +101,8 @@ tudo em todo artigo):**
   meses para o resultado definitivo.
 - Presença digital: Instagram do Dr. Vitor `@drvitorfrauches` (bio pública: "Frauches
   Precision FUE® — sem raspar / Resultado tão natural que ninguém percebe /
-  +1.200 cirurgias ISHRS • WFI • SBRCC") e site institucional
-  `drvitorfrauches.com.br`.
+  [...] ISHRS • WFI • SBRCC"; a contagem de cirurgias da bio foi omitida aqui, use
+  o número institucional acima) e site institucional `drvitorfrauches.com.br`.
 
 ### Linguagem de marketing do site vs. linguagem do blog
 
