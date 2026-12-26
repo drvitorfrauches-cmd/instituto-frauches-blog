@@ -17,7 +17,7 @@ export const WHATSAPP_URL_EN = `https://wa.me/5527992858541?text=${encodeURIComp
   WHATSAPP_MESSAGE_EN,
 )}`;
 
-export const INSTAGRAM_URL = "https://instagram.com/drvitorfrauches";
+export const INSTAGRAM_URL = "https://instagram.com/dr.vitorfrauches";
 
 export const FACEBOOK_URL = "https://www.facebook.com/sietransplantecapilar/";
 

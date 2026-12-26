@@ -150,7 +150,7 @@ export default function SobrePage() {
         </a>
         . Você também pode acompanhar conteúdo no{" "}
         <a href={INSTAGRAM_URL} className="underline" target="_blank" rel="noopener noreferrer">
-          Instagram @drvitorfrauches
+          Instagram @dr.vitorfrauches
         </a>
         .
       </P>

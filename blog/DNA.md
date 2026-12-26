@@ -10,7 +10,7 @@ contrário.
 O Instituto Frauches é uma clínica de restauração capilar em Vitória, Espírito Santo,
 fundada pelo Dr. Vitor Frauches e pelo Dr. Bruno Frauches. O blog fala em nome do
 **Dr. Vitor Frauches**, médico especialista em transplante capilar e tricologia.
-Fontes destas informações: `drvitorfrauches.com.br` e Instagram `@drvitorfrauches`
+Fontes destas informações: `drvitorfrauches.com.br` e Instagram `@dr.vitorfrauches`
 (consultados em 2026-07-25). Se algum dado mudar (novo número de cirurgias, nova
 tecnologia, etc.), atualize primeiro o site oficial e depois reflita aqui.
 
@@ -99,7 +99,7 @@ tudo em todo artigo):**
   significativa da queda e novos fios visíveis entre 3-6 meses; a partir de 6
   meses, cerca de 55% do resultado final já visível, evoluindo até por volta de 12
   meses para o resultado definitivo.
-- Presença digital: Instagram do Dr. Vitor `@drvitorfrauches` (bio pública: "Frauches
+- Presença digital: Instagram do Dr. Vitor `@dr.vitorfrauches` (bio registrada no perfil anterior: "Frauches
   Precision FUE® — sem raspar / Resultado tão natural que ninguém percebe /
   [...] ISHRS • WFI • SBRCC"; a contagem de cirurgias da bio foi omitida aqui, use
   o número institucional acima) e site institucional `drvitorfrauches.com.br`.
@@ -121,7 +121,7 @@ absoluta "indolor" como promessa).
   pré-preenchida curta pedindo avaliação (ex.: `?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20transplante%20capilar.`).
   Use `WHATSAPP_URL` exportado de `lib/blog/site.ts` para montar o link, nunca
   digite o número solto no corpo do artigo.
-- **Canal secundário**: Instagram do Dr. Vitor, `https://instagram.com/drvitorfrauches`
+- **Canal secundário**: Instagram do Dr. Vitor, `https://instagram.com/dr.vitorfrauches`
   (`INSTAGRAM_URL` em `lib/blog/site.ts`). Use quando o CTA for mais sobre
   acompanhar conteúdo/casos do que agendar direto (ex.: menção ao final de um
   artigo educativo, sem forçar).
