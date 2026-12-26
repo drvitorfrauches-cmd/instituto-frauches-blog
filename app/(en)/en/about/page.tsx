@@ -159,7 +159,7 @@ export default function AboutPage() {
         </a>
         . You can also follow Dr. Vitor on{" "}
         <a href={INSTAGRAM_URL} className="underline" target="_blank" rel="noopener noreferrer">
-          Instagram @drvitorfrauches
+          Instagram @dr.vitorfrauches
         </a>
         .
       </P>
