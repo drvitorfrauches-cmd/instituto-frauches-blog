@@ -9,7 +9,7 @@ export const meta: PostMeta = {
   description: "Transplante capilar em cabelo crespo: diagnóstico antes da cirurgia, densidade da área doadora, risco de queloide e cuidados com tranças e química.",
   publishedAt: "2026-12-27",
   updatedAt: "2026-12-27",
-  readingTime: 10,
+  readingTime: 11,
   category: "Transplante capilar",
   author: AUTHOR,
   coverImage: {
@@ -58,7 +58,7 @@ export default function Article() {
       <P>{"Se quiser aprofundar essa parte, o artigo sobre "}<Link href="/blog/transplante-capilar-cabelo-cacheado" className="underline">{"transplante capilar em cabelo cacheado"}</Link>{" explica a curva do folículo e compara outros estudos de extração."}</P>
 
       <H2 id="etapas-do-planejamento">{"Quais são as etapas do planejamento?"}</H2>
-      <P>{"No Instituto Frauches, o planejamento segue o Protocolo Frauches Precision FUE®. Quando o cabelo é crespo, a sequência que faz mais sentido é esta:"}</P>
+      <P>{"No Instituto Frauches, o planejamento segue o Protocolo Frauches Precision. Quando o cabelo é crespo, a sequência que faz mais sentido é esta:"}</P>
       <OL>
         <LI><Strong>{"Fechar o diagnóstico."}</Strong>{" História de tranças, apliques, alisamento e coceira ou dor no topo, seguida de tricoscopia. Suspeita de alopecia cicatricial pode pedir biópsia."}</LI>
         <LI><Strong>{"Estabilizar a queda."}</Strong>{" Doença inflamatória ativa e tração em curso são tratadas primeiro."}</LI>
@@ -70,7 +70,7 @@ export default function Article() {
       <P>{"Os médicos fazem toda a extração e todas as pré-incisões, que são os pequenos canais que recebem os enxertos. A equipe cirúrgica faz a implantação com o implanter, orientando a curva do fio para o mesmo lado dos vizinhos."}</P>
 
       <H2 id="precisa-raspar">{"É preciso raspar o cabelo crespo para operar?"}</H2>
-      <P>{"Nem sempre. Trabalhamos com o UGraft Zeus® System, que permite a extração sem raspar inclusive em cabelos longos e afro. A escolha depende do tamanho da cirurgia, da área doadora e do comportamento dos fios no teste. Para quem usa o cabelo comprido, tranças ou dreads, vale discutir isso cedo, porque penteados presos precisam ser desfeitos para o exame e para a cirurgia."}</P>
+      <P>{"Nem sempre. Trabalhamos com o UGraft Zeus® System e o Mamba Trivelini, que permitem a extração sem raspar inclusive em cabelos longos e afro. A escolha depende do tamanho da cirurgia, da área doadora e do comportamento dos fios no teste. Para quem usa o cabelo comprido, tranças ou dreads, vale discutir isso cedo, porque penteados presos precisam ser desfeitos para o exame e para a cirurgia."}</P>
 
       <H2 id="queloide">{"Quem tem tendência a queloide pode fazer transplante capilar?"}</H2>
       <P>{"Depende do histórico. Queloide é uma cicatriz que cresce além do limite da ferida, e a tendência é mais comum em pessoas de pele negra. Ter um queloide na orelha não proíbe automaticamente o transplante, mas exige avaliação cuidadosa. Queloides múltiplos, ou já instalados no couro cabeludo, podem levar à decisão de não operar."}</P>
