@@ -9,7 +9,7 @@ export const meta: PostMeta = {
   description:
     "Por onde começar sobre transplante capilar: técnica FUE, área doadora, preço, dor, recuperação, resultado e como escolher uma clínica, tudo em um só lugar.",
   publishedAt: "2026-07-26",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-27",
   readingTime: 6,
   category: "Guias",
   author: AUTHOR,
@@ -100,6 +100,7 @@ export default function Article() {
         <LI><Link href="/blog/transplante-capilar-apos-queimadura" className="underline">{"Transplante capilar após queimadura"}</Link>{": quando a cicatriz aceita enxertos, o que os estudos mostram e quando o caso pede outra abordagem."}</LI>
         <LI><Link href="/blog/transplante-capilar-apos-micropigmentacao" className="underline">{"Transplante capilar após micropigmentação"}</Link>{": quando o pigmento pode ficar, quando sai antes com laser e como as duas técnicas se combinam."}</LI>
         <LI><Link href="/blog/transplante-capilar-cabelo-cacheado" className="underline">{"Transplante capilar em cabelo cacheado"}</Link>{": por que o folículo curvo muda a extração FUE, o que os estudos mostram e por que o cacho ajuda na cobertura."}</LI>
+        <LI><Link href="/blog/transplante-capilar-cabelo-crespo" className="underline">{"Transplante capilar em cabelo crespo"}</Link>{": o diagnóstico que vem antes da cirurgia, a densidade da área doadora, o risco de queloide e os cuidados com tranças e química."}</LI>
       </UL>
 
       <H2 id="perguntas-frequentes">{"Perguntas frequentes"}</H2>
