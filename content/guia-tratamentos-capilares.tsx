@@ -27,6 +27,7 @@ export default function Article() {
       <H2 id="medicamentos">{"Medicamentos com mais evidência"}</H2>
       <UL>
         <LI><Link href="/blog/minoxidil-para-queda-de-cabelo" className="underline">{"Minoxidil para queda de cabelo"}</Link>{": tópico, oral, tempo de resultado e efeitos adversos."}</LI>
+        <LI><Link href="/blog/minoxidil-oral-faz-mal-para-o-coracao" className="underline">{"Minoxidil oral faz mal para o coração?"}</Link>{": o que os estudos mostram sobre pressão, batimentos e pericárdio, quem precisa de cautela e quais sinais exigem atendimento."}</LI>
         <LI><Link href="/blog/finasterida-para-calvicie" className="underline">{"Finasterida para calvície"}</Link>{": como age, resultados esperados e cuidados."}</LI>
         <LI><Link href="/blog/parar-de-tomar-finasterida" className="underline">{"Parar de tomar finasterida: o que acontece com o cabelo?"}</Link>{": linha do tempo depois da suspensão, pausas, retomada e o que muda para quem já fez transplante."}</LI>
         <LI><Link href="/blog/finasterida-e-minoxidil-juntos" className="underline">{"Finasterida e minoxidil juntos"}</Link>{": por que a combinação é tão usada, mecanismos complementares, o que mostram as meta-análises e o que esperar do tratamento."}</LI>
