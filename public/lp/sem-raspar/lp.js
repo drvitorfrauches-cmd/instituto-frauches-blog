@@ -4,7 +4,7 @@ const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 
 /* ---------- WhatsApp com mensagem própria e origem do anúncio ---------- */
-const PHONE = '5527992858541';
+const PHONE = '5527992388763';
 const params = new URLSearchParams(location.search);
 const origem = params.get('utm_campaign') || params.get('utm_source') || (params.has('gclid') ? 'google-ads' : 'site');
 const msg = `Olá! Vi a página do transplante sem raspar e quero saber se o meu caso pode ser feito sem raspar. (origem: ${origem})`;

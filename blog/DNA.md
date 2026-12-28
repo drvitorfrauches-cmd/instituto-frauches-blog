@@ -117,7 +117,7 @@ escreva algo como "a cirurgia é feita com anestesia local e sedação, então o
 paciente não sente dor durante o procedimento" (fato verificável, sem a palavra
 absoluta "indolor" como promessa).
 - **CTA de agendamento (canal primário: WhatsApp)**: todo artigo termina com um
-  link para o WhatsApp `https://wa.me/5527992858541`, com uma mensagem
+  link para o WhatsApp `https://wa.me/5527992388763`, com uma mensagem
   pré-preenchida curta pedindo avaliação (ex.: `?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20transplante%20capilar.`).
   Use `WHATSAPP_URL` exportado de `lib/blog/site.ts` para montar o link, nunca
   digite o número solto no corpo do artigo.

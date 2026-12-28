@@ -6,14 +6,14 @@ export const SITE_NAME = "Instituto Frauches";
 const WHATSAPP_MESSAGE =
   "Olá! Gostaria de agendar uma avaliação para transplante capilar.";
 
-export const WHATSAPP_URL = `https://wa.me/5527992858541?text=${encodeURIComponent(
+export const WHATSAPP_URL = `https://wa.me/5527992388763?text=${encodeURIComponent(
   WHATSAPP_MESSAGE,
 )}`;
 
 const WHATSAPP_MESSAGE_EN =
   "Hello! I would like to schedule a hair transplant evaluation.";
 
-export const WHATSAPP_URL_EN = `https://wa.me/5527992858541?text=${encodeURIComponent(
+export const WHATSAPP_URL_EN = `https://wa.me/5527992388763?text=${encodeURIComponent(
   WHATSAPP_MESSAGE_EN,
 )}`;
 
@@ -27,9 +27,9 @@ export const GOOGLE_BUSINESS_URL = "https://www.google.com/maps?cid=163029268097
 
 export const LOGO_PATH = "/brand/logo.jpg";
 
-export const PHONE_DISPLAY = "(27) 99285-8541";
-export const PHONE_DISPLAY_INTL = "+55 27 99285-8541";
-export const PHONE_TEL = "+5527992858541";
+export const PHONE_DISPLAY = "(27) 99238-8763";
+export const PHONE_DISPLAY_INTL = "+55 27 99238-8763";
+export const PHONE_TEL = "+5527992388763";
 
 export const CNPJ = "38.381.512/0001-18";
 

@@ -4,6 +4,6 @@ window.FUNIL = {
   paginaObrigado: "/manual/obrigado",
   guiaPdf: "/manual/assets/Guia-Transplante-Capilar-Sem-Armadilha.pdf",
   videoEmbed: "",              // vídeo do Dr. Vitor (opcional)
-  whatsapp: "5527992858541"
+  whatsapp: "5527992388763"
 };
 // atualizado em 17/12/2026
