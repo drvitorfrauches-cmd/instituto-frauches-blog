@@ -32,14 +32,14 @@ export default function Article() {
       <H2 id="como-a-cor-influencia">{"Como a cor do cabelo influencia o transplante capilar?"}</H2>
       <P>{"A cor do cabelo influencia o transplante capilar pelo contraste: o olho enxerga falha quando a pele tem um tom muito diferente do fio. Se os tons são próximos, a pele que aparece entre os fios se mistura com eles e o cérebro lê o conjunto como cabelo."}</P>
       <P>{"Os cirurgiões chamam isso de ilusão de densidade. O transplante raramente devolve a quantidade de fios que a pessoa tinha aos 18 anos, porque a área doadora (nuca e laterais, de onde saem os folículos) é limitada. O trabalho é distribuir uma quantidade finita de fios de modo que pareça mais. Um contraste baixo facilita. Um contraste alto cobra mais precisão."}</P>
-      <P>{"A ideia de que a cor faz parte do poder de cobertura do cabelo é antiga na especialidade. Uma classificação da calvície publicada em 2000 por um dermatologista francês incluiu a cor entre as características que definem essa cobertura, junto com densidade, calibre, formato, comprimento e velocidade de crescimento dos fios. É a proposta de um único autor, e não um teste de quanto cada fator pesa."}</P>
+      <P>{"A ideia de que a cor faz parte do poder de cobertura do cabelo é antiga na especialidade. Uma classificação da calvície publicada em 2000 por um dermatologista francês incluiu a cor entre as características que definem essa cobertura, junto com densidade, calibre, formato, comprimento e velocidade de crescimento dos fios. É a proposta de um único autor, sem medir quanto cada fator pesa."}</P>
 
       <H2 id="combinacoes-de-cor">{"Quais combinações de cabelo e pele dão mais aparência de densidade?"}</H2>
       <P>{"Combinações de tons próximos costumam dar mais aparência de densidade. As situações mais comuns são estas:"}</P>
       <UL>
         <LI><Strong>{"Cabelo preto ou castanho-escuro e pele clara"}</Strong>{": contraste alto. O couro cabeludo se destaca entre os fios, principalmente com cabelo curto, molhado ou sob luz vinda de cima."}</LI>
         <LI><Strong>{"Cabelo escuro e pele morena ou negra"}</Strong>{": contraste menor. A pele ajuda a disfarçar os espaços."}</LI>
-        <LI><Strong>{"Cabelo loiro ou castanho-claro e pele clara"}</Strong>{": contraste baixo. Em compensação, muitas pessoas loiras têm fios finos, que cobrem menos cada uma. Uma coisa pode anular parte da outra."}</LI>
+        <LI><Strong>{"Cabelo loiro ou castanho-claro e pele clara"}</Strong>{": contraste baixo. Em compensação, muitas pessoas loiras têm fios finos, que cobrem menos pele. Uma coisa pode anular parte da outra."}</LI>
         <LI><Strong>{"Cabelo grisalho ou branco e pele clara"}</Strong>{": contraste baixo, com transição suave na linha frontal."}</LI>
         <LI><Strong>{"Cabelo grisalho ou branco e pele escura"}</Strong>{": o contraste volta a subir, agora com o fio mais claro do que a pele."}</LI>
       </UL>
