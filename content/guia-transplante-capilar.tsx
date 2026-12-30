@@ -9,7 +9,7 @@ export const meta: PostMeta = {
   description:
     "Por onde começar sobre transplante capilar: técnica FUE, área doadora, preço, dor, recuperação, resultado e como escolher uma clínica, tudo em um só lugar.",
   publishedAt: "2026-07-26",
-  updatedAt: "2026-12-27",
+  updatedAt: "2026-12-30",
   readingTime: 6,
   category: "Guias",
   author: AUTHOR,
@@ -47,6 +47,7 @@ export default function Article() {
         <LI><Link href="/blog/densidade-area-doadora-transplante-capilar" className="underline">{"Densidade da área doadora: como é calculada antes do transplante"}</Link>{": unidades foliculares por cm², calibre dos fios e quanto dá para extrair com segurança."}</LI>
         <LI><Link href="/blog/donor-dominance-transplante-capilar" className="underline">{"Donor dominance no transplante capilar: por que o fio não cai?"}</Link>{": o princípio que faz o fio da nuca manter a resistência à calvície, seus limites e a zona segura."}</LI>
         <LI><Link href="/blog/dense-packing-transplante-capilar" className="underline">{"Dense packing no transplante capilar"}</Link>{": quando enxertos muito próximos ajudam, quais são os riscos e como a densidade é definida."}</LI>
+        <LI><Link href="/blog/cor-do-cabelo-transplante-capilar" className="underline">{"Cor do cabelo e transplante capilar"}</Link>{": como o contraste entre fio e pele muda a densidade percebida, e o que considerar em cabelos escuros, claros e grisalhos."}</LI>
         <LI><Link href="/blog/hairline-natural-transplante-capilar" className="underline">{"Hairline natural"}</Link>{": como é desenhada a linha frontal."}</LI>
         <LI><Link href="/blog/como-identificar-transplante-capilar-natural" className="underline">{"Como identificar um transplante capilar natural"}</Link>{": os sinais de um bom planejamento."}</LI>
         <LI><Link href="/blog/calvicie-feminina-transplante-capilar" className="underline">{"Calvície feminina: transplante capilar funciona?"}</Link>{": causas da queda em mulheres, critérios de candidatura e o que muda no planejamento."}</LI>
