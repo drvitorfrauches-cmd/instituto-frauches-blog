@@ -8,8 +8,8 @@ export const meta: PostMeta = {
   title: "Cor do cabelo influencia o resultado do transplante capilar?",
   description: "A cor do cabelo influencia o transplante capilar porque o contraste com a pele muda a densidade que se vê. Entenda o efeito em fios pretos, loiros e grisalhos.",
   publishedAt: "2026-12-30",
-  updatedAt: "2026-12-30",
-  readingTime: 10,
+  updatedAt: "2026-12-31",
+  readingTime: 11,
   category: "Técnica FUE",
   author: AUTHOR,
   coverImage: {
