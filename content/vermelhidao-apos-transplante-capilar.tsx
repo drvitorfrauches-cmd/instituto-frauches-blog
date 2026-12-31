@@ -8,8 +8,8 @@ export const meta: PostMeta = {
   title: "Quanto tempo dura a vermelhidão após o transplante capilar?",
   description: "A vermelhidão após o transplante capilar diminui em semanas, mas pode deixar um rosado por meses. Veja prazos, efeito do tom de pele e sinais de alerta.",
   publishedAt: "2026-12-30",
-  updatedAt: "2026-12-30",
-  readingTime: 10,
+  updatedAt: "2026-12-31",
+  readingTime: 11,
   category: "Transplante capilar",
   author: AUTHOR,
   coverImage: {
